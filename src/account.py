@@ -1,4 +1,11 @@
 class Account:
-    def __init__(self, first_name, last_name):
-        self.first_name = first_name
-        self.last_name = last_name
+    def __init__(self):
+        self.balance = 0.0
+
+    def incoming_transfer(self, amount: int):
+        if amount > 0:
+            self.balance += amount
+    
+    def outgoing_transfer(self, amount: int):
+        if 0 < amount <= self.balance:
+            self.balance -= amount
