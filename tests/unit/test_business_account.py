@@ -1,9 +1,7 @@
 from src.account import BusinessAccount
 import pytest
 
-
 class TestBusinessAccount:
-
     @pytest.fixture
     def valid_nip(self):
         return {

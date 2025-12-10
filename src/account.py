@@ -2,7 +2,6 @@ import re
 from datetime import date
 import os
 import requests
-import pytest
 
 class Account:
     def __init__(self):

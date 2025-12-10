@@ -1,5 +1,4 @@
 import requests, pytest, random
-from app.api import registry
 
 BASE_URL = "http://127.0.0.1:5000"
 
