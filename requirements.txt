@@ -1,1 +1,6 @@
 pytest==8.4.2
+coverage
+flask
+requests
+pytest-mock
+pymongo
